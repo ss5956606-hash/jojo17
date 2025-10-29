@@ -1,0 +1,5 @@
+{
+  "name": "Tafreegh",
+  "description": "An application to transcribe and summarize content from images or audio files in Arabic and English, featuring a clean, futuristic interface.",
+  "requestFramePermissions": []
+}
